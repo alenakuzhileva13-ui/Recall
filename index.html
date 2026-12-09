@@ -217,7 +217,7 @@ input[type=date],input[type=time],select.fld{-webkit-appearance:none;appearance:
 .sw.on{background:var(--sel2);border-color:var(--pu)}.sw.on::after{transform:translateX(20px);background:var(--pu)}
 /* ---- адаптивность ---- */
 :root{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
-@supports(height:100dvh){html,body{height:100dvh}}
+@supports(height:100dvh){html{height:100dvh}body{height:100%}}
 .app{max-width:1400px}
 main,.view,.win{min-width:0}
 .grid{grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr))}
